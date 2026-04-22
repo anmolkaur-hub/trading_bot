@@ -1,0 +1,24 @@
+# Credentials — NEVER commit
+.env
+
+# Python artefacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Logs (keep the sample in /logs, ignore real rotated files)
+logs/*.log.[0-9]*
+
+# IDE / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

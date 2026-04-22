@@ -1,0 +1,50 @@
+2026-04-22 10:18:41 | INFO     | trading_bot          | Logging initialised — file: logs\trading_bot_20260422.log
+2026-04-22 10:18:41 | ERROR    | trading_bot.cli      | API credentials not found in environment variables.
+2026-04-22 10:23:24 | INFO     | trading_bot          | Logging initialised — file: logs\trading_bot_20260422.log
+2026-04-22 10:23:24 | INFO     | trading_bot.client   | BinanceFuturesClient initialised (base_url=https://testnet.binancefuture.com)
+2026-04-22 10:23:24 | INFO     | trading_bot.client   | Fetching account info
+2026-04-22 10:23:25 | ERROR    | trading_bot.client   | API error -1021: Timestamp for this request was 1000ms ahead of the server's time.
+2026-04-22 10:23:25 | ERROR    | trading_bot.cli      | account command failed: Binance API error -1021: Timestamp for this request was 1000ms ahead of the server's time.
+2026-04-22 10:26:18 | INFO     | trading_bot          | Logging initialised — file: logs\trading_bot_20260422.log
+2026-04-22 10:26:18 | INFO     | trading_bot.client   | BinanceFuturesClient initialised (base_url=https://testnet.binancefuture.com)
+2026-04-22 10:26:18 | INFO     | trading_bot.client   | Fetching account info
+2026-04-22 10:27:02 | INFO     | trading_bot          | Logging initialised — file: logs\trading_bot_20260422.log
+2026-04-22 10:27:02 | INFO     | trading_bot.cli      | CLI: place order | symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=None stop=None
+2026-04-22 10:27:02 | INFO     | trading_bot.client   | BinanceFuturesClient initialised (base_url=https://testnet.binancefuture.com)
+2026-04-22 10:27:02 | INFO     | trading_bot.orders   | Placing MARKET order | BUY BTCUSDT qty=0.01
+2026-04-22 10:27:02 | INFO     | trading_bot.client   | Placing BUY MARKET order | symbol=BTCUSDT qty=0.01 price=N/A
+2026-04-22 10:27:03 | INFO     | trading_bot.client   | Order accepted | orderId=13060132643 status=NEW
+2026-04-22 10:27:03 | INFO     | trading_bot.orders   | MARKET order filled | orderId=13060132643 executedQty=0.0000 avgPrice=0.00
+2026-04-22 10:27:03 | INFO     | trading_bot.cli      | CLI: order result | success=True orderId=13060132643
+2026-04-22 10:27:20 | INFO     | trading_bot          | Logging initialised — file: logs\trading_bot_20260422.log
+2026-04-22 10:27:20 | INFO     | trading_bot.cli      | CLI: place order | symbol=BTCUSDT side=SELL type=LIMIT qty=0.01 price=85000 stop=None
+2026-04-22 10:27:20 | INFO     | trading_bot.client   | BinanceFuturesClient initialised (base_url=https://testnet.binancefuture.com)
+2026-04-22 10:27:20 | INFO     | trading_bot.orders   | Placing LIMIT order | SELL BTCUSDT qty=0.01 @ 85000
+2026-04-22 10:27:20 | INFO     | trading_bot.client   | Placing SELL LIMIT order | symbol=BTCUSDT qty=0.01 price=85000
+2026-04-22 10:27:21 | INFO     | trading_bot.client   | Order accepted | orderId=13060133477 status=NEW
+2026-04-22 10:27:21 | INFO     | trading_bot.orders   | LIMIT order accepted | orderId=13060133477 status=NEW
+2026-04-22 10:27:21 | INFO     | trading_bot.cli      | CLI: order result | success=True orderId=13060133477
+2026-04-22 10:27:28 | INFO     | trading_bot          | Logging initialised — file: logs\trading_bot_20260422.log
+2026-04-22 10:27:28 | INFO     | trading_bot.cli      | CLI: place order | symbol=BTCUSDT side=BUY type=STOP_MARKET qty=0.01 price=None stop=95000
+2026-04-22 10:27:28 | INFO     | trading_bot.client   | BinanceFuturesClient initialised (base_url=https://testnet.binancefuture.com)
+2026-04-22 10:27:28 | INFO     | trading_bot.orders   | Placing STOP_MARKET order | BUY BTCUSDT qty=0.01 stopPrice=95000
+2026-04-22 10:27:28 | INFO     | trading_bot.client   | Placing BUY STOP_MARKET order | symbol=BTCUSDT qty=0.01 price=N/A
+2026-04-22 10:27:29 | ERROR    | trading_bot.client   | API error -4120: Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-04-22 10:27:29 | ERROR    | trading_bot.orders   | STOP_MARKET order failed (API): Binance API error -4120: Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-04-22 10:27:29 | INFO     | trading_bot.cli      | CLI: order result | success=False orderId=None
+2026-04-22 10:31:14 | INFO     | trading_bot          | Logging initialised — file: logs\trading_bot_20260422.log
+2026-04-22 10:31:14 | INFO     | trading_bot.cli      | CLI: place order | symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=None stop=None
+2026-04-22 10:31:14 | INFO     | trading_bot.client   | BinanceFuturesClient initialised (base_url=https://testnet.binancefuture.com)
+2026-04-22 10:31:14 | INFO     | trading_bot.orders   | Placing MARKET order | BUY BTCUSDT qty=0.01
+2026-04-22 10:31:14 | INFO     | trading_bot.client   | Placing BUY MARKET order | symbol=BTCUSDT qty=0.01 price=N/A
+2026-04-22 10:31:14 | INFO     | trading_bot.client   | Order accepted | orderId=13060144374 status=NEW
+2026-04-22 10:31:14 | INFO     | trading_bot.orders   | MARKET order filled | orderId=13060144374 executedQty=0.0000 avgPrice=0.00
+2026-04-22 10:31:14 | INFO     | trading_bot.cli      | CLI: order result | success=True orderId=13060144374
+2026-04-22 10:31:15 | INFO     | trading_bot          | Logging initialised — file: logs\trading_bot_20260422.log
+2026-04-22 10:31:15 | INFO     | trading_bot.cli      | CLI: place order | symbol=BTCUSDT side=SELL type=LIMIT qty=0.01 price=85000 stop=None
+2026-04-22 10:31:15 | INFO     | trading_bot.client   | BinanceFuturesClient initialised (base_url=https://testnet.binancefuture.com)
+2026-04-22 10:31:15 | INFO     | trading_bot.orders   | Placing LIMIT order | SELL BTCUSDT qty=0.01 @ 85000
+2026-04-22 10:31:15 | INFO     | trading_bot.client   | Placing SELL LIMIT order | symbol=BTCUSDT qty=0.01 price=85000
+2026-04-22 10:31:16 | INFO     | trading_bot.client   | Order accepted | orderId=13060144427 status=NEW
+2026-04-22 10:31:16 | INFO     | trading_bot.orders   | LIMIT order accepted | orderId=13060144427 status=NEW
+2026-04-22 10:31:16 | INFO     | trading_bot.cli      | CLI: order result | success=True orderId=13060144427
